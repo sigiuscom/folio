@@ -1,6 +1,7 @@
 import { renderHook, act } from '@testing-library/react';
 import { describe, it, expect } from 'vitest';
-import { LanguageProvider, useLanguage } from '../contexts/LanguageContext';
+import { LanguageProvider } from '../contexts/LanguageContext';
+import { useLanguage } from '../contexts/language-context';
 
 describe('LanguageContext', () => {
   it('provides default language as English', () => {

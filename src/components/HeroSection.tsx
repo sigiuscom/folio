@@ -1,4 +1,4 @@
-import { useLanguage } from '@/contexts/LanguageContext';
+import { useLanguage } from '@/contexts/language-context';
 import { useMagnetic } from '@/hooks/use-magnetic';
 import ScrambleText from '@/components/ScrambleText';
 

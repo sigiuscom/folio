@@ -1,4 +1,4 @@
-import { useLanguage } from '@/contexts/LanguageContext';
+import { useLanguage } from '@/contexts/language-context';
 import { useInView } from '@/hooks/use-in-view';
 
 const technologies = [
