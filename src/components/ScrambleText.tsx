@@ -26,7 +26,7 @@ const ScrambleText = ({
 }: ScrambleTextProps) => {
   const [display, setDisplay] = useState(text);
   const rafRef = useRef(0);
-  const timerRef = useRef<ReturnType<typeof setTimeout>>();
+  const timerRef = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
   useEffect(() => {
     if (prefersReduced()) {

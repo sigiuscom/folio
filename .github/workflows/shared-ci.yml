@@ -33,4 +33,4 @@ jobs:
     uses: sigiuscom/workflows/.github/workflows/node-app.yml@abea93b7090b57a94605010312003cff58a457af # main
     with:
       package-manager: npm
-      typecheck-cmd: 'npx tsc --noEmit'
+      typecheck-cmd: 'npx tsc --noEmit -p tsconfig.app.json'

@@ -1,15 +1,19 @@
-import "@testing-library/jest-dom";
+import "@testing-library/jest-dom/vitest";
 import { vi } from "vitest";
 
 // DOM tests exercise the fallback for browsers without a canvas context.
 vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue(null);
 
-// Polyfill for IntersectionObserver (needed for framer-motion)
+// Polyfill for IntersectionObserver (jsdom does not implement it)
 window.IntersectionObserver = window.IntersectionObserver || class {
   observe = vi.fn();
   unobserve = vi.fn();
   disconnect = vi.fn();
-  constructor() {}
+  readonly root = null;
+  readonly rootMargin = "0px";
+  readonly scrollMargin = "0px";
+  readonly thresholds = [0];
+  takeRecords = () => [];
 };
 
 Object.defineProperty(window, "matchMedia", {
