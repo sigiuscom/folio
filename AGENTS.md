@@ -26,6 +26,20 @@ GitHub Actions `.github/workflows/ci-cd-deployment.yml`:
 - шаги: `npm ci` -> lint -> test -> build
 - на push в `master` деплой `dist/` в ветку `deployment` (GitHub Pages), CNAME `sigius.com`
 
+## Файлы для агентов
+
+Контент для машинного чтения лежит в `public/` и должен обновляться вместе с
+`src/contexts/LanguageContext.tsx` (навыки, услуги, стек, блок `#agents`):
+
+- `public/llms.txt` -- краткий профиль по стандарту llmstxt.org
+- `public/llms-full.txt` -- полный профиль (EN + краткое RU)
+- `public/profile.json` -- структурированный профиль, валидный JSON
+- `public/robots.txt` -- явный allow для AI-краулеров + Sitemap
+- `public/sitemap.xml`
+- JSON-LD `ProfilePage` + `Person`, canonical и alternate-ссылки в `index.html`
+
+Проверка консистентности: `src/test/agent-files.test.ts`.
+
 ## Связанное
 
 - Operational hub: `../CLAUDE.md`

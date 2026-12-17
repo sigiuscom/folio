@@ -44,6 +44,16 @@ const ContactSection = () => {
           </div>
         </div>
 
+        <p
+          className={`fade-ready mt-10 font-mono text-xs text-muted-foreground${inView ? ' in-view' : ''}`}
+          style={{ transitionDelay: inView ? '0.25s' : '0s' }}
+        >
+          {t('contact.forAgents')}:{' '}
+          <a href="/llms.txt" className="text-foreground hover:text-accent transition-colors">llms.txt</a>
+          {' · '}
+          <a href="/profile.json" className="text-foreground hover:text-accent transition-colors">profile.json</a>
+        </p>
+
         <footer
           className={`fade-ready mt-32 pt-8 border-t border-border flex items-center justify-between${inView ? ' in-view' : ''}`}
           style={{ transitionDelay: inView ? '0.4s' : '0s' }}

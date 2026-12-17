@@ -18,6 +18,8 @@ describe('ServicesSection Component', () => {
     expect(screen.getByText(/Improve reliability, performance and security/i)).toBeInTheDocument();
     expect(screen.getByText(/Automate infrastructure and CI\/CD/i)).toBeInTheDocument();
     expect(screen.getByText(/Design AI-ready systems/i)).toBeInTheDocument();
+    expect(screen.getByText(/Build agent platforms: harnesses, MCP servers, memory and skills/i)).toBeInTheDocument();
+    expect(screen.getByText(/Deploy self-hosted LLM inference and gateways/i)).toBeInTheDocument();
   });
 
   it('renders numbered service items', () => {
@@ -28,6 +30,8 @@ describe('ServicesSection Component', () => {
     expect(screen.getByText('03')).toBeInTheDocument();
     expect(screen.getByText('04')).toBeInTheDocument();
     expect(screen.getByText('05')).toBeInTheDocument();
+    expect(screen.getByText('06')).toBeInTheDocument();
+    expect(screen.getByText('07')).toBeInTheDocument();
   });
 
   it('has correct CSS classes applied', () => {
@@ -38,7 +42,7 @@ describe('ServicesSection Component', () => {
     expect(section).toBeInTheDocument();
     expect(section).toHaveClass('py-24', 'md:py-32', 'border-t');
 
-    const serviceItems = screen.getAllByText(/Design cloud-native|Build and scale|Improve reliability|Automate infrastructure|Design AI-ready/);
+    const serviceItems = screen.getAllByText(/Design cloud-native|Build and scale|Improve reliability|Automate infrastructure|Design AI-ready|Build agent platforms|Deploy self-hosted/);
     serviceItems.forEach(item => {
       expect(item).toHaveClass('text-xl', 'md:text-2xl', 'font-display', 'font-medium');
     });
@@ -62,7 +66,7 @@ describe('ServicesSection Component', () => {
     renderWithProvider(<ServicesSection />);
 
     const numberElements = screen.getAllByText(/0\d/);
-    expect(numberElements.length).toBe(5);
+    expect(numberElements.length).toBe(7);
 
     numberElements.forEach(num => {
       expect(num).toHaveClass('text-accent', 'font-display', 'tabular-nums');

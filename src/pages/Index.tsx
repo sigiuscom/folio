@@ -6,6 +6,7 @@ import TelemetryBadge from '@/components/TelemetryBadge';
 import HeroSection from '@/components/HeroSection';
 import SkillsSection from '@/components/SkillsSection';
 import TechSection from '@/components/TechSection';
+import AgentStackSection from '@/components/AgentStackSection';
 import ServicesSection from '@/components/ServicesSection';
 import ContactSection from '@/components/ContactSection';
 
@@ -29,6 +30,7 @@ const Index = () => {
           <HeroSection />
           <SkillsSection />
           <TechSection />
+          <AgentStackSection />
           <ServicesSection />
           <ContactSection />
         </main>

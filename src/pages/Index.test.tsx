@@ -10,6 +10,7 @@ describe('Index Page', () => {
     expect(screen.getByText(/Systems Engineer/i)).toBeInTheDocument(); // Hero section
     expect(screen.getByText(/Expertise/i)).toBeInTheDocument(); // Skills section
     expect(screen.getByText(/Technologies/i)).toBeInTheDocument(); // Tech section
+    expect(screen.getByText(/AI Agents & Inference/i)).toBeInTheDocument(); // Agent stack section
     expect(screen.getByText(/How I can help/i)).toBeInTheDocument(); // Services section
 
     // Use more specific selectors for Contact since there are multiple "Contact" texts
@@ -28,7 +29,7 @@ describe('Index Page', () => {
     render(<Index />);
 
     // Check that translated content is present
-    expect(screen.getByText(/I design, build and operate scalable, reliable and secure systems/i))
+    expect(screen.getByText(/I design, build and operate cloud-native platforms, agent platforms and self-hosted AI inference/i))
       .toBeInTheDocument();
   });
 });

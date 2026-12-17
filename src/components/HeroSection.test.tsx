@@ -7,9 +7,9 @@ describe('HeroSection Component', () => {
   it('renders hero content correctly', () => {
     renderWithProvider(<HeroSection />);
 
-    expect(screen.getByText(/Systems Engineer · DevOps · Cloud Architect/i)).toBeInTheDocument();
-    expect(screen.getByText(/I design, build and operate scalable, reliable and secure systems/i)).toBeInTheDocument();
-    expect(screen.getByText(/From Kubernetes and CI\/CD to AI-ready cloud platforms/i)).toBeInTheDocument();
+    expect(screen.getByText(/Systems Engineer · Platform Architect · AI Infrastructure/i)).toBeInTheDocument();
+    expect(screen.getByText(/I design, build and operate cloud-native platforms, agent platforms and self-hosted AI inference/i)).toBeInTheDocument();
+    expect(screen.getByText(/From Kubernetes and GitOps to AI agents and LLM serving/i)).toBeInTheDocument();
     expect(screen.getByText(/Contact me/i)).toBeInTheDocument();
   });
 
@@ -21,7 +21,7 @@ describe('HeroSection Component', () => {
     expect(sectionElement).toBeInTheDocument();
     expect(sectionElement).toHaveClass('px-6', 'md:px-12', 'lg:px-24');
 
-    const title = screen.getByText(/Systems Engineer · DevOps · Cloud Architect/i);
+    const title = screen.getByText(/Systems Engineer · Platform Architect · AI Infrastructure/i);
     expect(title).toHaveClass('text-4xl', 'sm:text-5xl', 'md:text-6xl', 'lg:text-7xl');
   });
 

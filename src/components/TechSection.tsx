@@ -8,7 +8,8 @@ const technologies = [
   'Prometheus', 'Grafana', 'Loki',
   'Keycloak', 'OAuth2', 'OIDC',
   'Linux', 'Networking',
-  'AI / LLM', 'MLOps',
+  'ArgoCD', 'Karpenter', 'OpenTelemetry', 'PostgreSQL',
+  'AI / LLM', 'vLLM', 'MCP', 'Langfuse', 'MLOps',
 ];
 
 const TechSection = () => {

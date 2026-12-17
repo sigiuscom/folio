@@ -11,6 +11,8 @@ const ServicesSection = () => {
     t('services.3'),
     t('services.4'),
     t('services.5'),
+    t('services.6'),
+    t('services.7'),
   ];
 
   return (

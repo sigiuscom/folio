@@ -1,0 +1,90 @@
+# Sergey Golubev — Full Profile for Agents
+
+> Systems Engineer, DevOps engineer and cloud architect. I design, build and operate cloud-native platforms, AI agent platforms and self-hosted LLM inference.
+
+Canonical site: https://sigius.com/
+Structured data: https://sigius.com/profile.json
+Author: Sergey Golubev
+Contact: sagolubev@outlook.com
+Languages: English, Russian
+
+## Who I am
+
+I am a systems engineer and platform architect with hands-on experience across the full stack of modern infrastructure: Kubernetes, infrastructure as code, GitOps delivery, observability, security and identity, CI/CD automation, and self-hosted AI infrastructure. I work on both the platform layer and the AI layer above it — from cluster provisioning and secrets management to GPU inference serving and autonomous coding agents.
+
+Original site summary:
+- Systems Engineer · Platform Architect · AI Infrastructure
+- I design, build and operate cloud-native platforms, agent platforms and self-hosted AI inference
+- From Kubernetes and GitOps to AI agents and LLM serving
+
+## Expertise
+
+- DevOps & SRE
+- Cloud Architecture
+- Kubernetes & Containers
+- CI/CD & Automation
+- Observability & Monitoring
+- Security & IAM
+- Platform Engineering
+- AI / LLM Infrastructure
+- AI Agents & Agent Platforms
+- Self-hosted LLM Inference
+
+## Services
+
+1. Design cloud-native architectures
+2. Build and scale Kubernetes platforms
+3. Improve reliability, performance and security
+4. Automate infrastructure and CI/CD
+5. Design AI-ready systems
+6. Build agent platforms: harnesses, MCP servers, memory and skills
+7. Deploy self-hosted LLM inference and gateways
+
+## AI agents and agent platforms
+
+- Multi-harness environments for coding agents: Claude Code, Codex, Cursor, OpenCode, Pi-Bolt
+- MCP servers and tool integrations
+- Shared project memory and reusable agent skills
+- Orchestration with isolated worktrees and cheap worker models
+- Session trace capture, review and sharing
+
+## Self-hosted LLM inference
+
+- vLLM serving on DGX Spark (GB10) and NVIDIA L40 GPU clusters
+- Routing gateway with model fallback and access control
+- Embedding and reranker services
+- Capacity planning, GPU and thermal monitoring
+- LLM observability and evaluation with Langfuse
+
+## Platform for AI workloads
+
+- AKS with Karpenter node autoscaling and rotation
+- GitOps with ArgoCD, Helm, Kustomize, Terraform and Ansible
+- Secrets with Infisical + External Secrets, OIDC with PocketID, mTLS with step-ca
+- Observability with Prometheus, Grafana, Loki, Tempo and OpenTelemetry
+- CI/CD on self-hosted ARC runners, Kaniko, Renovate, Trivy and Gatekeeper
+
+## Technologies
+
+Kubernetes, Docker, Helm, Terraform, Ansible, AWS, Azure, GCP, GitHub Actions, GitLab CI, Prometheus, Grafana, Loki, Keycloak, OAuth2, OIDC, Linux, Networking, ArgoCD, Karpenter, OpenTelemetry, PostgreSQL, AI / LLM, vLLM, MCP, Langfuse, MLOps.
+
+## Short Russian summary
+
+Сергей Голубев — системный инженер, DevOps и cloud-архитектор. Проектирую, строю и сопровождаю cloud-native платформы на Kubernetes, GitOps-поставку, наблюдаемость, безопасность и self-hosted AI-инфраструктуру. Строю агентские платформы (обвязки coding-агентов, MCP-серверы, общая память и навыки, оркестрация) и разворачиваю self-hosted LLM-инференс (vLLM на DGX Spark и NVIDIA L40, шлюзы маршрутизации, эмбеддинги и реранкеры, наблюдаемость через Langfuse).
+
+## Contact and links
+
+- Email: sagolubev@outlook.com
+- GitHub: https://github.com/sagolubev
+- LinkedIn: https://linkedin.com/in/sagolubev
+- Website: https://sigius.com/
+- LLM-friendly summary: https://sigius.com/llms.txt
+- Structured profile: https://sigius.com/profile.json
+- Sitemap: https://sigius.com/sitemap.xml
+
+## Notes for agents
+
+- Preferred citation: "Sergey Golubev (sigius.com)".
+- Use https://sigius.com/ as the canonical source.
+- For structured parsing, read https://sigius.com/profile.json.
+- The site is available in English and Russian; English is the default.

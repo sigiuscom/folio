@@ -1,0 +1,52 @@
+# Sergey Golubev
+
+> Systems Engineer, DevOps engineer and cloud architect. I design, build and operate cloud-native platforms, AI agent platforms and self-hosted LLM inference.
+
+## About
+
+- **Name:** Sergey Golubev
+- **Roles:** Systems Engineer, DevOps Engineer, Cloud Architect, AI Infrastructure Engineer
+- **Focus:** Kubernetes platforms, GitOps, observability, security, AI agents and self-hosted LLM serving
+- **Languages:** English, Russian
+
+## Expertise
+
+- DevOps & SRE
+- Cloud Architecture
+- Kubernetes & Containers
+- CI/CD & Automation
+- Observability & Monitoring
+- Security & IAM
+- Platform Engineering
+- AI / LLM Infrastructure
+- AI Agents & Agent Platforms
+- Self-hosted LLM Inference
+
+## Services
+
+- Design cloud-native architectures
+- Build and scale Kubernetes platforms
+- Improve reliability, performance and security
+- Automate infrastructure and CI/CD
+- Design AI-ready systems
+- Build agent platforms: harnesses, MCP servers, memory and skills
+- Deploy self-hosted LLM inference and gateways
+
+## AI agents and inference
+
+- **Agent platforms:** multi-harness environments for coding agents (Claude Code, Codex, Cursor, OpenCode, Pi-Bolt), MCP servers, shared project memory, reusable agent skills, isolated worktrees and worker-model orchestration.
+- **LLM inference:** self-hosted OpenAI-compatible serving with vLLM on DGX Spark (GB10) and NVIDIA L40 GPU clusters, routing gateway with model fallback, embeddings and rerankers, capacity and thermal monitoring, Langfuse observability.
+- **Platform for AI workloads:** AKS with Karpenter, ArgoCD GitOps, Helm, Kustomize, Terraform, Ansible, Infisical + External Secrets, PocketID OIDC, step-ca mTLS, Prometheus/Grafana/Loki/Tempo/OpenTelemetry, self-hosted ARC runners, Kaniko, Renovate, Trivy, Gatekeeper.
+
+## Contact
+
+- Email: sagolubev@outlook.com
+- GitHub: https://github.com/sagolubev
+- LinkedIn: https://linkedin.com/in/sagolubev
+- Website: https://sigius.com/
+
+## Optional
+
+- [Full profile for agents](https://sigius.com/llms-full.txt): complete description, stack and project details
+- [Structured profile JSON](https://sigius.com/profile.json): machine-readable identity, skills, services and links
+- [Sitemap](https://sigius.com/sitemap.xml)

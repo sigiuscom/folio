@@ -21,6 +21,8 @@ describe('SkillsSection Component', () => {
     expect(screen.getByText(/Security & IAM/i)).toBeInTheDocument();
     expect(screen.getByText(/AI \/ LLM Infrastructure/i)).toBeInTheDocument();
     expect(screen.getByText(/Platform Engineering/i)).toBeInTheDocument();
+    expect(screen.getByText(/AI Agents & Agent Platforms/i)).toBeInTheDocument();
+    expect(screen.getByText(/Self-hosted LLM Inference/i)).toBeInTheDocument();
   });
 
   it('has correct CSS classes applied', () => {
@@ -31,8 +33,8 @@ describe('SkillsSection Component', () => {
     expect(section).toBeInTheDocument();
     expect(section).toHaveClass('py-24', 'md:py-32', 'border-t');
 
-    const skillItems = screen.getAllByText(/DevOps|Cloud|Kubernetes|CI\/CD|Observability|Security|AI|Platform/);
-    expect(skillItems.length).toBe(8);
+    const skillItems = screen.getAllByText(/DevOps|Cloud|Kubernetes|CI\/CD|Observability|Security|AI|Platform|LLM/);
+    expect(skillItems.length).toBe(10);
 
     skillItems.forEach(item => {
       expect(item).toHaveClass('text-lg', 'font-display', 'font-medium');

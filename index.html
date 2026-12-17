@@ -5,20 +5,78 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="alternate icon" href="/favicon.ico" />
+    <link rel="canonical" href="https://sigius.com/" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-friendly profile" />
+    <link rel="alternate" type="application/json" href="/profile.json" title="Structured profile" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" />
-    <title>Systems Engineer · DevOps · Cloud Architect</title>
-    <meta name="description" content="Consulting, architecture reviews and complex systems design. DevOps, Kubernetes, Cloud, CI/CD expertise." />
+    <title>Sergey Golubev — Systems Engineer · Platform Architect · AI Infrastructure</title>
+    <meta name="description" content="Systems Engineer, DevOps and Cloud Architect. Kubernetes platforms, GitOps, observability, security, AI agent platforms and self-hosted LLM inference." />
     <meta name="author" content="Sergey Golubev" />
+    <meta name="robots" content="index, follow" />
 
-    <meta property="og:title" content="Systems Engineer · DevOps · Cloud Architect" />
-    <meta property="og:description" content="Consulting, architecture reviews and complex systems design. DevOps, Kubernetes, Cloud, CI/CD expertise." />
+    <meta property="og:site_name" content="Sergey Golubev" />
+    <meta property="og:url" content="https://sigius.com/" />
+    <meta property="og:title" content="Sergey Golubev — Systems Engineer · Platform Architect · AI Infrastructure" />
+    <meta property="og:description" content="Kubernetes platforms, GitOps, observability, security, AI agent platforms and self-hosted LLM inference." />
     <meta property="og:type" content="website" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Sergey Golubev — Systems Engineer · Platform Architect · AI Infrastructure" />
+    <meta name="twitter:description" content="Kubernetes platforms, GitOps, observability, security, AI agent platforms and self-hosted LLM inference." />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfilePage",
+            "@id": "https://sigius.com/#profile",
+            "url": "https://sigius.com/",
+            "name": "Sergey Golubev — Systems Engineer, Platform Architect, AI Infrastructure",
+            "inLanguage": ["en", "ru"],
+            "mainEntity": { "@id": "https://sigius.com/#person" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://sigius.com/#person",
+            "name": "Sergey Golubev",
+            "url": "https://sigius.com/",
+            "email": "mailto:sagolubev@outlook.com",
+            "jobTitle": ["Systems Engineer", "DevOps Engineer", "Cloud Architect", "AI Infrastructure Engineer"],
+            "description": "Systems Engineer, DevOps and Cloud Architect. I design, build and operate cloud-native platforms, AI agent platforms and self-hosted LLM inference.",
+            "knowsAbout": [
+              "Kubernetes",
+              "DevOps",
+              "Cloud Architecture",
+              "GitOps",
+              "Observability",
+              "Security and IAM",
+              "AI Agents and Agent Platforms",
+              "MCP",
+              "Self-hosted LLM Inference",
+              "vLLM"
+            ],
+            "knowsLanguage": ["en", "ru"],
+            "sameAs": [
+              "https://github.com/sagolubev",
+              "https://linkedin.com/in/sagolubev"
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
 
   <body>
     <div id="root"></div>
+    <noscript>
+      <h1>Sergey Golubev — Systems Engineer · Platform Architect · AI Infrastructure</h1>
+      <p>I design, build and operate cloud-native platforms, AI agent platforms and self-hosted LLM inference: Kubernetes, GitOps, observability, security, MCP, coding agent harnesses, vLLM on DGX Spark and NVIDIA L40 GPUs.</p>
+      <p>Contact: <a href="mailto:sagolubev@outlook.com">sagolubev@outlook.com</a> · GitHub: <a href="https://github.com/sagolubev">github.com/sagolubev</a> · LinkedIn: <a href="https://linkedin.com/in/sagolubev">linkedin.com/in/sagolubev</a></p>
+      <p>Machine-readable profile: <a href="/llms.txt">llms.txt</a> · <a href="/llms-full.txt">llms-full.txt</a> · <a href="/profile.json">profile.json</a></p>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

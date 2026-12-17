@@ -23,7 +23,7 @@ describe('LanguageContext', () => {
 
     const { result } = renderHook(() => useLanguage(), { wrapper });
 
-    expect(result.current.t('hero.title')).toBe('Systems Engineer · DevOps · Cloud Architect');
+    expect(result.current.t('hero.title')).toBe('Systems Engineer · Platform Architect · AI Infrastructure');
     expect(result.current.t('skills.title')).toBe('Expertise');
     expect(result.current.t('nonexistent.key')).toBe('nonexistent.key'); // fallback to key
   });
@@ -37,7 +37,7 @@ describe('LanguageContext', () => {
 
     // Initially in English
     expect(result.current.language).toBe('en');
-    expect(result.current.t('hero.title')).toBe('Systems Engineer · DevOps · Cloud Architect');
+    expect(result.current.t('hero.title')).toBe('Systems Engineer · Platform Architect · AI Infrastructure');
 
     // Switch to Russian
     act(() => {
@@ -45,7 +45,7 @@ describe('LanguageContext', () => {
     });
 
     expect(result.current.language).toBe('ru');
-    expect(result.current.t('hero.title')).toBe('Системный инженер · DevOps · Cloud-архитектор');
+    expect(result.current.t('hero.title')).toBe('Системный инженер · Платформенный архитектор · AI-инфраструктура');
 
     // Switch back to English
     act(() => {
@@ -53,7 +53,7 @@ describe('LanguageContext', () => {
     });
 
     expect(result.current.language).toBe('en');
-    expect(result.current.t('hero.title')).toBe('Systems Engineer · DevOps · Cloud Architect');
+    expect(result.current.t('hero.title')).toBe('Systems Engineer · Platform Architect · AI Infrastructure');
   });
 
   it('throws error when used outside provider', () => {

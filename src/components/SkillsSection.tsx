@@ -10,6 +10,8 @@ const skills = [
   'security',
   'ai',
   'platform',
+  'agents',
+  'inference',
 ];
 
 const SkillsSection = () => {
