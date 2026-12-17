@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "1.0",
+  "type": "profile",
+  "canonicalUrl": "https://sigius.com/",
+  "identity": {
+    "name": "Sergey Golubev",
+    "roles": [
+      "Systems Engineer",
+      "DevOps Engineer",
+      "Cloud Architect",
+      "AI Infrastructure Engineer"
+    ],
+    "headline": "Systems Engineer · Platform Architect · AI Infrastructure",
+    "summary": "I design, build and operate cloud-native platforms, agent platforms and self-hosted AI inference.",
+    "languages": ["en", "ru"]
+  },
+  "contact": {
+    "email": "sagolubev@outlook.com",
+    "github": "https://github.com/sagolubev",
+    "linkedin": "https://linkedin.com/in/sagolubev",
+    "website": "https://sigius.com/"
+  },
+  "expertise": [
+    "DevOps & SRE",
+    "Cloud Architecture",
+    "Kubernetes & Containers",
+    "CI/CD & Automation",
+    "Observability & Monitoring",
+    "Security & IAM",
+    "Platform Engineering",
+    "AI / LLM Infrastructure",
+    "AI Agents & Agent Platforms",
+    "Self-hosted LLM Inference"
+  ],
+  "services": [
+    "Design cloud-native architectures",
+    "Build and scale Kubernetes platforms",
+    "Improve reliability, performance and security",
+    "Automate infrastructure and CI/CD",
+    "Design AI-ready systems",
+    "Build agent platforms: harnesses, MCP servers, memory and skills",
+    "Deploy self-hosted LLM inference and gateways"
+  ],
+  "ai": {
+    "agentPlatforms": [
+      "Coding agent harnesses: Claude Code, Codex, Cursor, OpenCode, Pi-Bolt",
+      "MCP servers and tool integrations",
+      "Shared project memory and reusable agent skills",
+      "Orchestration with isolated worktrees and cheap worker models",
+      "Session trace capture, review and sharing"
+    ],
+    "inference": [
+      "vLLM serving on DGX Spark (GB10) and NVIDIA L40 GPU clusters",
+      "Routing gateway with model fallback and access control",
+      "Embedding and reranker services",
+      "Capacity planning, GPU and thermal monitoring",
+      "LLM observability and evaluation with Langfuse"
+    ],
+    "platform": [
+      "AKS with Karpenter node autoscaling and rotation",
+      "GitOps with ArgoCD, Helm, Kustomize, Terraform and Ansible",
+      "Secrets with Infisical + External Secrets, OIDC with PocketID, mTLS with step-ca",
+      "Observability with Prometheus, Grafana, Loki, Tempo and OpenTelemetry",
+      "CI/CD on self-hosted ARC runners, Kaniko, Renovate, Trivy and Gatekeeper"
+    ]
+  },
+  "technologies": [
+    "Kubernetes",
+    "Docker",
+    "Helm",
+    "Terraform",
+    "Ansible",
+    "AWS",
+    "Azure",
+    "GCP",
+    "GitHub Actions",
+    "GitLab CI",
+    "Prometheus",
+    "Grafana",
+    "Loki",
+    "Keycloak",
+    "OAuth2",
+    "OIDC",
+    "Linux",
+    "Networking",
+    "ArgoCD",
+    "Karpenter",
+    "OpenTelemetry",
+    "PostgreSQL",
+    "AI / LLM",
+    "vLLM",
+    "MCP",
+    "Langfuse",
+    "MLOps"
+  ],
+  "preferredCitation": "Sergey Golubev (sigius.com)",
+  "links": {
+    "home": "https://sigius.com/",
+    "llmsTxt": "https://sigius.com/llms.txt",
+    "llmsFull": "https://sigius.com/llms-full.txt",
+    "sitemap": "https://sigius.com/sitemap.xml"
+  }
+}
